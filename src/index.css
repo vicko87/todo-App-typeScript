@@ -1,0 +1,76 @@
+body {
+  background: #1a1a2e;
+  color: #eee;
+}
+
+.todoapp {
+  background: #16213e;
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+}
+
+.todoapp h1 {
+  color: #0f3460;
+  text-shadow: none;
+}
+
+.new-todo,
+.edit {
+  background: #0f3460;
+  color: #eee;
+  border: 2px solid #4ecdc4 !important;
+  border-radius: 4px;
+}
+
+.new-todo::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+.todo-list li {
+  border-bottom: 1px solid #0f3460;
+  color: #eee;
+  background: #16213e;
+}
+
+.todo-list li label {
+  color: #eee;
+}
+
+.todo-list li.completed label {
+  color: #555;
+  text-decoration: line-through;
+}
+
+.toggle {
+  accent-color: #4ecdc4;
+}
+
+.footer {
+  background: #16213e;
+  color: #aaa;
+  border-top: 1px solid #0f3460;
+}
+
+.filters li a {
+  color: #aaa;
+  border-color: transparent;
+}
+
+.filters li a:hover {
+  border-color: #4ecdc4;
+  color: #4ecdc4;
+}
+
+.filters li a.selected {
+  border-color: #4ecdc4;
+  color: #4ecdc4;
+}
+
+.clear-completed {
+  color: #aaa;
+}
+
+.clear-completed:hover {
+  color: #4ecdc4;
+}
